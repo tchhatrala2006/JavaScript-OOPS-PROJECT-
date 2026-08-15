@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        class ATM {
+            #pin
+            Balance = 0
+            constructor(pin) {
+                this.#pin = pin
+
+            }
+            show() {
+
+                if (this.#pin == 2006) {
+                    console.log("Done")
+                    let type = prompt("Enter the Your Type: ")
+
+                    switch (type) {
+                        case 'Saving':
+                            console.log(type)
+                            let ac = prompt("Enter the Your Money option: ")
+                            switch (ac) {
+                                case 'credit':
+                                    console.log(ac)
+                                    this.Balance += 10000
+                                    console.log(this.Balance)
+                                    let money = prompt("Enter the Answer: ")
+                                    switch (money) {
+                                        case 'Yes':
+                                            let m = Number(prompt("Enter the Money: "))
+                                            this.Balance += m
+                                            console.log(this.Balance)
+                                            break
+                                        case "No":
+                                            console.log(this.Balance)
+                                            break
+
+                                    }
+                                    break
+                                case 'debit':
+                                    console.log(ac)
+                                    this.Balance += 10000
+                                    console.log(this.Balance)
+                                    let money1 = prompt("Enter the Answer: ")
+                                    switch (money1) {
+                                        case 'Yes':
+                                            let m = Number(prompt("Enter the Money: "))
+                                            this.Balance -= m
+                                            console.log(this.Balance)
+                                            break
+                                        case "No":
+                                            console.log(this.Balance)
+                                            break
+
+                                    }
+                                    break
+                                default:
+                                    console.log('Not a option')
+                            }
+                            break
+                        case 'Current':
+                            console.log(type)
+                            let ac1 = prompt("Enter the Your Money option: ")
+                            switch (ac1) {
+                                case 'credit':
+                                    console.log(ac1)
+                                    this.Balance += 10000
+                                    console.log(this.Balance)
+                                    let money = prompt("Enter the Answer: ")
+                                    switch (money) {
+                                        case 'Yes':
+                                            let m = Number(prompt("Enter the Money: "))
+                                            this.Balance += m
+                                            console.log(this.Balance)
+                                            break
+                                        case "No":
+                                            console.log(this.Balance)
+
+                                            break
+                                    }
+                                    break
+                                case 'debit':
+                                    console.log(ac1)
+                                    this.Balance += 10000
+                                    console.log(this.Balance)
+                                    let money1 = prompt("Enter the Answer: ")
+                                    switch (money1) {
+                                        case 'Yes':
+                                            let m = Number(prompt("Enter the Money: "))
+                                            this.Balance -= m
+                                            console.log(this.Balance)
+                                            break
+                                        case "No":
+                                            console.log(this.Balance)
+                                            break
+
+                                    }
+                                    break
+                                default:
+                                    console.log("Not a Option")
+                            }
+                    }
+
+                }
+                else {
+                    console.log("This Pin is Wrong ")
+                }
+            }
+        }
+        let pin = Number(prompt("Enter the Your Pin: "))
+        let a = new ATM(pin)
+        a.show()
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>
